@@ -15,4 +15,4 @@ The PredixUIKit is a framework of data visualization components based on the [Pr
 
 **API Documentation**
 
-* For native API documentation specific to iOS/macOS please visit the [code documentation site](https://predixdev.github.io/PredixMobileUIKit/)
+* The framework is fully documented for Xcode's quick help. Additionally, full online documentation can be found here: [documentation site](http://predixdev.github.io/PredixMobileUIKit/)
