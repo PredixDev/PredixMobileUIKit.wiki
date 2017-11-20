@@ -16,4 +16,4 @@
 
 **API Documentation:**
 
-* [API Docs](https://predixdev.github.io/PredixSDKForiOS/index.html)
+* [API Docs](https://predixdev.github.io/PredixMobileUIKit/index.html)
