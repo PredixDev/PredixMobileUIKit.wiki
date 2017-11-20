@@ -1,1 +1,1 @@
-Welcome to the PredixMobileUIKit wiki!
+The PredixUIKit is a framework of data visualization components based on the [Predix Design System](https://www.predix-ui.com/#/home) and common components meant to speed development when the [Predix SDK for iOS](https://github.com/predixdev/predixsdkforios) and the PredixUIKit are used together.
