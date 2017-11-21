@@ -44,24 +44,28 @@ github "PredixDev/PredixMobileUIKit" >= 0.3
 2. Download the PredixUIKit source from https://github.com/PredixDev/PredixMobileUIKit
 3. Download the latest PredixSDKForiOS release from https://github.com/PredixDev/PredixSDKForiOS/releases
 4. Put the exploded source and framework into a directory in your projects folder structure
-Image
+*Insert Image*
 5. Open the PredixUIKit project and remove the Charts.xcodeproj that is in red
 6. Drag the Charts.xcodeproj you put into your project folder into the PredixUIKit project
-Image 
+*Insert Image*
 7. Add the Charts.framework and PredixSDK.framework to the projects linked libraries
-Image
+*Insert Image*
 8. Add the PredixSDK.framework to the Copy Files section of the framework target
-Image
-9. The project should now compile
-10. Close the PredixUIKit project
+*Insert Image*
+9. Added the directory to the `framework search paths` in your targets build settings
+*Insert Image*
+10. Added the directory to the `import paths` in your targets build settings
+*Insert Image*
+11. The project should now compile
+12. Close the PredixUIKit project
 
 ## Including the dependencies in the application
 
 1. Open your application's project in Xcode
 2. Locate the PrediMobileUIKit.xcodeproj in finder and drag it into your Xcode project under the main project
-PUT IMAGE HERE
+*Insert Image*
 3. Add the PredixMobileUIKit.framework and PredixSDK.framework to the Embedded Binaries section under your application target
-PUT IMAGE HERE
+*Insert Image*
 
 ### Using the frameworks in Interface Builder
 
@@ -73,7 +77,7 @@ module: PredixMobileUIKit
 
 If all went correctly you should see this image in Interface Builder:
 
-Image here
+*Insert Image*
 
 ### Using the frameworks in code
 
