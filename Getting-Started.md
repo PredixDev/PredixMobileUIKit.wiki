@@ -93,6 +93,12 @@ Now compile the project and the build should be successful
 
 ## Next Steps
 
+You can download the complete Carthage example project [here](files/Examples/PredixUIKit_GettingStarted.zip)
+
+or 
+
+You can download the complete source example project [here](files/Examples/PredixUIKit_GettentStartedSource.zip)
+
 more to come
 
 
