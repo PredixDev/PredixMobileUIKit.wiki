@@ -10,7 +10,7 @@ For a complete list of features, see the [features list](https://github.com/Pred
 
 This guide is for users familiar with Xcode, the Swift programming language, and the Swift coding concepts.  If you are not already familiar with these technologies and concepts you may want to consider reading Apple's [Getting Started documentation](https://developer.apple.com/library/content/referencelibrary/GettingStarted/DevelopiOSAppsSwift/) before continuing with this guide.
 
-**Before you begin:**
+**Before You Begin:**
 
 * Read the [README](https://github.com/PredixDev/PredixMobileUIKit/blob/master/README.md) file.
 * Download the required software.
@@ -23,7 +23,7 @@ This guide is for users familiar with Xcode, the Swift programming language, and
 
 ## **Install and Configure the PredixUIKit**
 
-You can choose to install the PredixUIKit using Carthage **or** by downloading from our GitHub repository source.
+You can choose to install the PredixUIKit using Carthage **or** by downloading our GitHub repository source.
 
 ### Using Carthage
 
@@ -59,7 +59,7 @@ github "PredixDev/PredixMobileUIKit" >= 0.3
 11. The project should now compile
 12. Close the PredixUIKit project
 
-## Including the dependencies in the application
+## Including the Dependencies in the Application
 
 1. Open your application's project in Xcode
 2. Locate the PrediMobileUIKit.xcodeproj in finder and drag it into your Xcode project under the main project
@@ -67,7 +67,7 @@ github "PredixDev/PredixMobileUIKit" >= 0.3
 3. Add the PredixMobileUIKit.framework and PredixSDK.framework to the Embedded Binaries section under your application target
 *Insert Image*
 
-### Using the frameworks in Interface Builder
+### Using the Frameworks in Interface Builder
 
 Open the projects Storyboard and select the View Controller, next set the following:
 ```
@@ -79,7 +79,7 @@ If all went correctly you should see this image in Interface Builder:
 
 *Insert Image*
 
-### Using the frameworks in code
+### Using the Frameworks in Code
 
 Open the projects ViewController.swift file and include the following imports:
 
@@ -89,7 +89,7 @@ import PredixMobileUIKit
 import PredixSDK
 ```
 
-Now compile the project and the build should be successful
+Now, compile the project and the build should be successful
 
 ## Next Steps
 
