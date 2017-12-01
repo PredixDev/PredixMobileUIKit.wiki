@@ -1,16 +1,16 @@
 # PredixUIKit
 
-The PredixUIKit for iOS is the easiest way to use ready made UI components that easily with the [Predix SDK for iOS]() and follow the [Predix Design System](https://www.predix-ui.com).  
+The PredixUIKit for iOS is the easiest way to use ready made UI components that easily integrate with the [Predix SDK for iOS]() and follow the [Predix Design System](https://www.predix-ui.com).  
 
-### features
+### Features
 
-For a list of all features please checkout our [features list](https://github.com/PredixDev/PredixMobileUIKit/wiki) from the main documentation page 
+For a complete list of features, see the [features list](https://github.com/PredixDev/PredixMobileUIKit/wiki) from the main documentation page 
 
 ## Prerequisites
 
-This guide assumes you are familiar with Xcode, the Swift programming language and the Swift coding concepts.  If you are not already familiar with these technologies and concepts you may want to consider reading Apple's [Getting Started documentation](https://developer.apple.com/library/content/referencelibrary/GettingStarted/DevelopiOSAppsSwift/) before continuing with this guide.
+This guide is for users familiar with Xcode, the Swift programming language, and the Swift coding concepts.  If you are not already familiar with these technologies and concepts you may want to consider reading Apple's [Getting Started documentation](https://developer.apple.com/library/content/referencelibrary/GettingStarted/DevelopiOSAppsSwift/) before continuing with this guide.
 
-**Also make sure you have:**
+**Before you begin:**
 
 * Read the [README](https://github.com/PredixDev/PredixMobileUIKit/blob/master/README.md) file.
 * Download the required software.
@@ -23,7 +23,7 @@ This guide assumes you are familiar with Xcode, the Swift programming language a
 
 ## **Install and Configure the PredixUIKit**
 
-You can choose to install the PredixUIKit using Carthage **or** by downloading the our GitHub repository source.
+You can choose to install the PredixUIKit using Carthage **or** by downloading from our GitHub repository source.
 
 ### Using Carthage
 
@@ -38,23 +38,23 @@ github "PredixDev/PredixMobileUIKit" >= 0.3
 4. Run `carthage update`
 5. `PredixMobileSDK.framework` is available at ./Carthage/Build/iOS
 
-### Downloading source dependencies
+### Downloading Source Dependencies
 
 1. Download the Charts source from https://github.com/danielgindi/Charts
 2. Download the PredixUIKit source from https://github.com/PredixDev/PredixMobileUIKit
 3. Download the latest PredixSDKForiOS release from https://github.com/PredixDev/PredixSDKForiOS/releases
-4. Put the exploded source and framework into a directory in your projects folder structure
+4. Place the exploded (unpacked) source and framework into a directory in your projects folder structure
 *Insert Image*
-5. Open the PredixUIKit project and remove the Charts.xcodeproj that is in red
-6. Drag the Charts.xcodeproj you put into your project folder into the PredixUIKit project
+5. Open the PredixUIKit project and remove the Charts.xcodeproj highlighted in red color
+6. Drag the Charts.xcodeproj and drop it into the PredixUIKit project 
 *Insert Image*
 7. Add the Charts.framework and PredixSDK.framework to the projects linked libraries
 *Insert Image*
 8. Add the PredixSDK.framework to the Copy Files section of the framework target
 *Insert Image*
-9. Added the directory to the `framework search paths` in your targets build settings
+9. Add the directory to the `framework search paths` in your targets build settings
 *Insert Image*
-10. Added the directory to the `import paths` in your targets build settings
+10. Add the directory to the `import paths` in your targets build settings
 *Insert Image*
 11. The project should now compile
 12. Close the PredixUIKit project
