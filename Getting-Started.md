@@ -25,7 +25,7 @@ This guide is for users familiar with Xcode, the Swift programming language, and
 
 You can choose to install the PredixUIKit using Carthage **or** by downloading our GitHub repository source.
 
-### Using Carthage
+##### Using Carthage
 
 1. If you haven’t already, install the latest version of Carthage
 2. Create a file named `cartfile`
@@ -38,7 +38,7 @@ github "PredixDev/PredixMobileUIKit" >= 0.3
 4. Run `carthage update`
 5. `PredixMobileSDK.framework` is available at ./Carthage/Build/iOS
 
-### Set Up 
+### Installing the Frameworks 
 
 1. Download the following source dependencies:
    * The Charts source from https://github.com/danielgindi/Charts
@@ -58,10 +58,10 @@ github "PredixDev/PredixMobileUIKit" >= 0.3
 *Insert Image*
 8. Add the directory to the `import paths` in your targets build settings
 *Insert Image*
-9. The project should now compile
-10. Close the PredixUIKit project
+9. Compile and close the PredixUIKit project
 
-## Including the Dependencies in the Application
+
+ ## Including the Dependencies in your Application
 
 1. Open your application's project in Xcode
 2. Locate the PrediMobileUIKit.xcodeproj in finder and drag it into your Xcode project under the main project
@@ -71,7 +71,9 @@ github "PredixDev/PredixMobileUIKit" >= 0.3
 
 ### Using the Frameworks in Interface Builder
 
-Open the projects Storyboard and select the View Controller, next set the following:
+1. Open the projects **Storyboard** and select the **View Controller**
+2. Set the following:
+
 ```
 class: PredixDonutView
 module: PredixMobileUIKit
