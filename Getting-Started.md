@@ -38,26 +38,28 @@ github "PredixDev/PredixMobileUIKit" >= 0.3
 4. Run `carthage update`
 5. `PredixMobileSDK.framework` is available at ./Carthage/Build/iOS
 
-### Downloading Source Dependencies
+### Set Up 
 
-1. Download the Charts source from https://github.com/danielgindi/Charts
-2. Download the PredixUIKit source from https://github.com/PredixDev/PredixMobileUIKit
-3. Download the latest PredixSDKForiOS release from https://github.com/PredixDev/PredixSDKForiOS/releases
-4. Place the exploded (unpacked) source and framework into a directory in your projects folder structure
+1. Download the following source dependencies:
+   * The Charts source from https://github.com/danielgindi/Charts
+   * The PredixUIKit source from https://github.com/PredixDev/PredixMobileUIKit
+   * The latest PredixSDKForiOS release from https://github.com/PredixDev/PredixSDKForiOS/releases
+
+2. Place the exploded (unpacked) source and framework into a directory in your projects folder structure
 *Insert Image*
-5. Open the PredixUIKit project and remove the Charts.xcodeproj highlighted in red color
-6. Drag the Charts.xcodeproj and drop it into the PredixUIKit project 
+3. Open the PredixUIKit project and remove the Charts.xcodeproj highlighted in red color
+4. Drag the Charts.xcodeproj and drop it into the PredixUIKit project 
 *Insert Image*
-7. Add the Charts.framework and PredixSDK.framework to the projects linked libraries
+5. Add the Charts.framework and PredixSDK.framework to the projects linked libraries
 *Insert Image*
-8. Add the PredixSDK.framework to the Copy Files section of the framework target
+6. Add the PredixSDK.framework to the Copy Files section of the framework target
 *Insert Image*
-9. Add the directory to the `framework search paths` in your targets build settings
+7. Add the directory to the `framework search paths` in your targets build settings
 *Insert Image*
-10. Add the directory to the `import paths` in your targets build settings
+8. Add the directory to the `import paths` in your targets build settings
 *Insert Image*
-11. The project should now compile
-12. Close the PredixUIKit project
+9. The project should now compile
+10. Close the PredixUIKit project
 
 ## Including the Dependencies in the Application
 
