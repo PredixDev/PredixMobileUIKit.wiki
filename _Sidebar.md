@@ -13,6 +13,7 @@
 * Authentication View (Coming soon!)
 * Time Series View (Coming soon!)
 * Data Visualization (Coming soon!)
+* Troubleshooting Tips (Coming soon!)
 
 **API Documentation:**
 
