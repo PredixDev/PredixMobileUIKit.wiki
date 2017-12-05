@@ -1,6 +1,6 @@
 # PredixUIKit
 
-The PredixUIKit for iOS is the easiest way to use ready made UI components that easily integrate with the [Predix SDK for iOS]() and follow the [Predix Design System](https://www.predix-ui.com).  
+The PredixUIKit for iOS is the easiest way to use ready-to-use user interface (UI) components that easily integrate with the [Predix SDK for iOS]() and follow the [Predix Design System](https://www.predix-ui.com).  
 
 ### Features
 
@@ -23,7 +23,7 @@ This guide is for users familiar with Xcode, the Swift programming language, and
 
 ## **Install and Configure the PredixUIKit**
 
-You can choose to install the PredixUIKit using Carthage **or** by downloading our GitHub repository source.
+You can choose to install the PredixUIKit using Carthage (as shown below) **or** by [downloading](https://github.com/PredixDev/PredixSDKForiOS/releases) our GitHub repository source.
 
 ##### Using Carthage
 
@@ -61,7 +61,7 @@ github "PredixDev/PredixMobileUIKit" >= 0.3
 9. Compile and close the PredixUIKit project
 
 
- ## Including the Dependencies in your Application
+ ### Including the Dependencies in your Application
 
 1. Open your application's project in Xcode
 2. Locate the `PrediMobileUIKit.xcodeproj` in finder and drag it into your Xcode project under the main project
@@ -79,7 +79,7 @@ class: PredixDonutView
 module: PredixMobileUIKit
 ```
 
-If the set up is successful, you will se the following image image in the **Interface Builder**:
+If the set up is successful, you will see the following image in the **Interface Builder**:
 
 *Insert Image*
 
