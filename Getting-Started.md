@@ -83,9 +83,9 @@ If all went correctly you should see this image in Interface Builder:
 
 *Insert Image*
 
-### Using the Frameworks in Code
+### Including the Frameworks in Xcode
 
-Open the projects ViewController.swift file and include the following imports:
+1. Open the projects `ViewController.swift` file and include the following imports:
 
 ```Swift
 import UIKit
@@ -93,7 +93,8 @@ import PredixMobileUIKit
 import PredixSDK
 ```
 
-Now, compile the project and the build should be successful
+2. Compile the project.
+3. If your build is not successful, check for these [common errors] and try again.
 
 ## Next Steps
 
