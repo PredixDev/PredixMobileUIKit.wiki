@@ -47,12 +47,12 @@ github "PredixDev/PredixMobileUIKit" >= 0.3
 
 2. Place the exploded (unpacked) source and framework into a directory in your projects folder structure
 *Insert Image*
-3. Open the PredixUIKit project and remove the Charts.xcodeproj highlighted in red color
-4. Drag the Charts.xcodeproj and drop it into the PredixUIKit project 
+3. Open the PredixUIKit project and remove the `Charts.xcodeproj` highlighted in red color
+4. Drag the `Charts.xcodeproj` and drop it into the PredixUIKit project 
 *Insert Image*
-5. Add the Charts.framework and PredixSDK.framework to the projects linked libraries
+5. Add the `Charts.framework` and `PredixSDK.framework` to the projects linked libraries
 *Insert Image*
-6. Add the PredixSDK.framework to the Copy Files section of the framework target
+6. Add the `PredixSDK.framework` to the **Copy Files** section of the framework target
 *Insert Image*
 7. Add the directory to the `framework search paths` in your targets build settings
 *Insert Image*
@@ -64,9 +64,9 @@ github "PredixDev/PredixMobileUIKit" >= 0.3
  ## Including the Dependencies in your Application
 
 1. Open your application's project in Xcode
-2. Locate the PrediMobileUIKit.xcodeproj in finder and drag it into your Xcode project under the main project
+2. Locate the `PrediMobileUIKit.xcodeproj` in finder and drag it into your Xcode project under the main project
 *Insert Image*
-3. Add the PredixMobileUIKit.framework and PredixSDK.framework to the Embedded Binaries section under your application target
+3. Add the `PredixMobileUIKit.framework` and `PredixSDK.framework` to the **Embedded Binaries** section under your application target
 *Insert Image*
 
 ### Using the Frameworks in Interface Builder
@@ -79,7 +79,7 @@ class: PredixDonutView
 module: PredixMobileUIKit
 ```
 
-If all went correctly you should see this image in Interface Builder:
+If the set up is successful, you will se the following image image in the **Interface Builder**:
 
 *Insert Image*
 
@@ -94,7 +94,7 @@ import PredixSDK
 ```
 
 2. Compile the project.
-3. If your build is not successful, check for these [common errors] and try again.
+3. If your build is not successful, check for these common errors in **Troubleshooting Tips** and try again.
 
 ## Next Steps
 
