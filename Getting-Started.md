@@ -70,10 +70,18 @@ github "PredixDev/PredixMobileUIKit" >= 0.3
 1. Open your application's project in Xcode
 2. Locate the `PrediMobileUIKit.xcodeproj` in finder and drag it into your Xcode project under the main project.  If you used `carthage` the directory will be ./Carthage/Checkout/PredixMobileUIKit
 
-![Add SDK to Project Image](files/GuildImages/GettingStarted/PredixUIKitProjectFinder.png)
+![Find project in finder](files/GuildImages/GettingStarted/PredixUIKitProjectFinder.png)
 
-3. Add the `PredixMobileUIKit.framework` and `PredixSDK.framework` to the **Embedded Binaries** section under your application target.  If you used `carthage` to pull in the dependancies the `PredixSDK.framework` is available at ./Carthage/Build/iOS
-*Insert Image*
+3. Select your base Xcode project
+4. Select the General tab in the editor window
+5. Scroll down to the Embedded Binaries section and press the `+` button
+
+![Where to add binary](files/GuildImages/GettingStarted/AddingAFramework.png)
+
+6. Press the `Add Other...` button
+7. Navigate to the base directory you created when you started the guide and then find the PredixSDK.framework and PredixMobileUIKit.framework and then select open.  If you used `carthage` the frameworks can be found in ./Carthage/Build/iOS
+
+![Add the frameworks](files/GuildImages/GettingStarted/SelectFrameworks.png)
 
 ### Using the Frameworks in Interface Builder
 
@@ -87,7 +95,7 @@ module: PredixMobileUIKit
 
 If the set up is successful, you will see the following image in the **Interface Builder**:
 
-*Insert Image*
+![Add the frameworks](files/GuildImages/GettingStarted/StoryBoard.png)
 
 ### Including the Frameworks in Xcode
 
@@ -100,7 +108,14 @@ import PredixSDK
 ```
 
 2. Compile the project.
-3. If your build is not successful, check for these common errors in **Troubleshooting Tips** and try again.
+
+**If your build is not successful, please try these tips**
+
+1. Select you project, then your target and finally the Build Settings tab.
+2. In the search box enter "framework search path"
+3. Make sure the property for the framework search path is `$(PROJECT_DIR)/../Carthage/Build/iOS` if you used Carthage (you may need to adjust this to point to the folder where the frameworks are if you compiled and downloaded the projects yourself).
+
+![Trouble shooting](files/GuildImages/GettingStarted/TroubleShooting.png)
 
 ## Next Steps
 
