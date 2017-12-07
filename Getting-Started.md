@@ -22,7 +22,7 @@ This guide is for users familiar with Xcode, the Swift programming language, and
 
 You can choose to install the PredixUIKit using Carthage (as shown below) **or** by [downloading](https://github.com/PredixDev/PredixSDKForiOS/releases) our GitHub repository source.
 
-##### Using Carthage (if you downloaded from source skip to the Downloading section)
+##### Using Carthage
 
 1. If you haven’t already, install the latest version of Carthage
 2. Create a folder where you are going to create your project
@@ -35,29 +35,7 @@ github "PredixDev/PredixMobileUIKit" >= 0.3
 ```
 5. Open the Terminal and navigate to the folder where you created the `cartfile`
 6. Run `carthage update`
-7. Jump to `Create a New Project`
-
-##### Downloading our GitHub repository source (If you used `carthage` you can skip this section)
-
-1. Download the following source dependencies:
-   * The Charts source from https://github.com/danielgindi/Charts
-   * The PredixUIKit source from https://github.com/PredixDev/PredixMobileUIKit
-   * The latest PredixSDKForiOS release from https://github.com/PredixDev/PredixSDKForiOS/releases
-
-2. Place the exploded (unpacked) source and framework into a directory in your projects folder structure
-*Insert Image*
-3. Open the PredixUIKit project and remove the `Charts.xcodeproj` highlighted in red color
-4. Drag the `Charts.xcodeproj` and drop it into the PredixUIKit project 
-*Insert Image*
-5. Add the `Charts.framework` and `PredixSDK.framework` to the projects linked libraries
-*Insert Image*
-6. Add the `PredixSDK.framework` to the **Copy Files** section of the framework target
-*Insert Image*
-7. Add the directory to the `framework search paths` in your targets build settings
-*Insert Image*
-8. Add the directory to the `import paths` in your targets build settings
-*Insert Image*
-9. Compile and close the PredixUIKit project
+7. Once carthage has finished running move on to the next section
 
 ## **Create a New Project**
 
@@ -121,11 +99,7 @@ import PredixSDK
 
 You can download the complete Carthage example project [here](files/Examples/PredixUIKit_GettingStarted.zip)
 
-or 
-
-You can download the complete source example project [here](files/Examples/PredixUIKit_GettentStartedSource.zip)
-
-more to come
+Next check out our section on how to do native authentication in our [Getting started with PredixAuthenticationView guide]().
 
 
 
