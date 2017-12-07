@@ -10,7 +10,7 @@
 **How-To Guides:**
 
 * [Getting Started](https://github.com/PredixDev/PredixMobileUIKit/wiki/Getting-Started)
-* Authentication View (Coming soon!)
+* [Authentication with native UI](https://github.com/PredixDev/PredixMobileUIKit/wiki/Authentication-with-native-UI)
 * Time Series View (Coming soon!)
 * Data Visualization (Coming soon!)
 * Troubleshooting Tips (Coming soon!)
