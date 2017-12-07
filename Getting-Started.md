@@ -13,32 +13,31 @@ This guide is for users familiar with Xcode, the Swift programming language, and
 **Before You Begin:**
 
 * Read the [README](https://github.com/PredixDev/PredixMobileUIKit/blob/master/README.md) file.
-* Download the required software.
-
-## **Create a New Project**
-
-  Open XCode and create a *Single View App* Xcode 
- 
-  **File** > **New** > **Project** > **iOS** > **Single View App**
+* You are using a Mac (you can not develop iOS/MacOS/TVOS/WatchOS applications on Windows or Linux).
+* Download Xcode 9.2 or later
+* Download and install the latest version of Carthage
+* Ensure you can get to external sites from the mac terminal
 
 ## **Install and Configure the PredixUIKit**
 
 You can choose to install the PredixUIKit using Carthage (as shown below) **or** by [downloading](https://github.com/PredixDev/PredixSDKForiOS/releases) our GitHub repository source.
 
-##### Using Carthage
+##### Using Carthage (if you downloaded from source skip to the Downloading section)
 
 1. If you haven’t already, install the latest version of Carthage
-2. Create a file named `cartfile`
-3. Enter the following dependencies into the `cartfile`:
+2. Create a folder where you are going to create your project
+3. Create a file named `cartfile` (the `cartfile` needs to be a plain text file.  TextEdit can can do this by selecting Format->Make Plain Text)
+4. Enter the following dependencies into the `cartfile`:
 ```
 binary "https://raw.githubusercontent.com/PredixDev/PredixSDKForiOS/master/Carthage/ios.json" >= 0.7
 github "danielgindi/Charts" >= 3.0.4
 github "PredixDev/PredixMobileUIKit" >= 0.3
 ```
-4. Run `carthage update`
-5. `PredixMobileSDK.framework` is available at ./Carthage/Build/iOS
+5. Open the Terminal and navigate to the folder where you created the `cartfile`
+6. Run `carthage update`
+7. Jump to `Create a New Project`
 
-### Installing the Frameworks 
+##### Downloading our GitHub repository source (If you used `carthage` you can skip this section)
 
 1. Download the following source dependencies:
    * The Charts source from https://github.com/danielgindi/Charts
@@ -60,13 +59,20 @@ github "PredixDev/PredixMobileUIKit" >= 0.3
 *Insert Image*
 9. Compile and close the PredixUIKit project
 
+## **Create a New Project**
+
+  Open XCode and create a *Single View App* Xcode 
+ 
+  **File** > **New** > **Project** > **iOS** > **Single View App**
 
  ### Including the Dependencies in your Application
 
 1. Open your application's project in Xcode
-2. Locate the `PrediMobileUIKit.xcodeproj` in finder and drag it into your Xcode project under the main project
-*Insert Image*
-3. Add the `PredixMobileUIKit.framework` and `PredixSDK.framework` to the **Embedded Binaries** section under your application target
+2. Locate the `PrediMobileUIKit.xcodeproj` in finder and drag it into your Xcode project under the main project.  If you used `carthage` the directory will be ./Carthage/Checkout/PredixMobileUIKit
+
+![Add SDK to Project Image](files/GuildImages/GettingStarted/PredixUIKitProjectFinder.png)
+
+3. Add the `PredixMobileUIKit.framework` and `PredixSDK.framework` to the **Embedded Binaries** section under your application target.  If you used `carthage` to pull in the dependancies the `PredixSDK.framework` is available at ./Carthage/Build/iOS
 *Insert Image*
 
 ### Using the Frameworks in Interface Builder
