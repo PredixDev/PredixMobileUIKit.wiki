@@ -16,7 +16,7 @@ This guide is for users familiar with Xcode, the Swift programming language, and
 * You are using a Mac (you can not develop iOS/MacOS/TVOS/WatchOS applications on Windows or Linux).
 * Download Xcode 9.2 or later
 * Download and install the latest version of Carthage
-* Ensure you can get to external sites from the mac terminal
+* If you are behind a firewall/proxy ensure access GitHub from the Mac Terminal
 
 ## **Install and Configure the PredixUIKit**
 
