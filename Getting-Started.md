@@ -20,10 +20,6 @@ This guide is for users familiar with Xcode, the Swift programming language, and
 
 ## **Install and Configure the PredixUIKit**
 
-You can choose to install the PredixUIKit using Carthage (as shown below) **or** by [downloading](https://github.com/PredixDev/PredixSDKForiOS/releases) our GitHub repository source.
-
-##### Using Carthage
-
 1. If you haven’t already, install the latest version of Carthage
 2. Create a folder where you are going to create your project
 3. Create a file named `cartfile` (the `cartfile` needs to be a plain text file.  TextEdit can can do this by selecting Format->Make Plain Text)
