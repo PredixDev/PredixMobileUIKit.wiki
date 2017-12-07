@@ -9,7 +9,7 @@ The PredixUIKit is a framework of data visualization components based on the [Pr
 **How-To Guides:**
 
 * [Getting Started](https://github.com/PredixDev/PredixMobileUIKit/wiki/Getting-Started)
-* Authentication View (Coming soon!)
+* [Authentication with native UI] (https://github.com/PredixDev/PredixMobileUIKit/wiki/Authentication-with-native-UI)
 * Time Series View (Coming soon!)
 * Data Visualization (Coming soon!)
 
