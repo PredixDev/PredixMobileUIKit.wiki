@@ -93,9 +93,7 @@ import PredixSDK
 
 ## Next Steps
 
-You can download the complete Carthage example project [here](files/Examples/PredixUIKit_GettingStarted.zip)
-
-Next check out our section on how to do native authentication in our [Getting started with PredixAuthenticationView guide]().
+download the complete [Carthage example project](https://github.com/PredixDev/PredixMobileUIKit/tree/develop/PredixMobileUIKitDemo)
 
 
 
